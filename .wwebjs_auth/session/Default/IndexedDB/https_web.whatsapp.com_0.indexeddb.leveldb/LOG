@@ -5,3 +5,9 @@
 2025/12/01-09:38:10.226 5700 Level-0 table #53: started
 2025/12/01-09:38:10.265 5700 Level-0 table #53: 1365112 bytes OK
 2025/12/01-09:38:10.268 5700 Delete type=0 #48
+2025/12/01-09:39:28.159 5230 Compacting 1@1 + 1@2 files
+2025/12/01-09:39:28.409 5230 Generated table #54@1: 46384 keys, 2203584 bytes
+2025/12/01-09:39:28.437 5230 Generated table #55@1: 6252 keys, 122951 bytes
+2025/12/01-09:39:28.437 5230 Compacted 1@1 + 1@2 files => 2326535 bytes
+2025/12/01-09:39:28.439 5230 compacted to: files[ 0 0 2 0 0 0 0 ]
+2025/12/01-09:42:47.694 2290 Manual compaction at level-0 from '\x00\x1a\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x1b\x00\x00\x00' @ 0 : 0; will stop at (end)

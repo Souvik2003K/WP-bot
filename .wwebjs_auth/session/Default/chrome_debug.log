@@ -13,3 +13,6 @@
 [1201/093624.512:INFO:CONSOLE(25191)] "[Report Only] Refused to compile or instantiate WebAssembly module because 'unsafe-eval' is not an allowed source of script in the following Content Security Policy directive: "script-src blob: 'self' 'nonce-aJCL6FVG' 'report-sample' https://static.whatsapp.net https://*.youtube.com https://maps.googleapis.com https://maps.gstatic.com https://lens.google.com/upload https://whatsapp-api.arkoselabs.com/".
 ", source: https://static.whatsapp.net/rsrc.php/v4/yJ/r/C9OeoeIAhiD.js (25191)
 [1201/093722.758:INFO:CONSOLE(113)] "Event handler of 'x-storagemutated-1' event must be added on the initial evaluation of worker script.", source: https://static.whatsapp.net/rsrc.php/v4/yJ/r/mYzEJhJVwmn.js (113)
+[1201/094247.524:INFO:CONSOLE(1026)] "Failed to parse video contentType: video/mp4; codecs=avc1.42000a", source: https://static.whatsapp.net/rsrc.php/v4iZLe4/yN/l/en_GB-j/ukOGG_de-Cy.js (1026)
+[1201/094247.526:INFO:CONSOLE(1026)] "Failed to parse video contentType: video/mp4; codecs=hev1.1.6.L93.B0", source: https://static.whatsapp.net/rsrc.php/v4iZLe4/yN/l/en_GB-j/ukOGG_de-Cy.js (1026)
+[1201/094253.767:INFO:CONSOLE(113)] "Event handler of 'x-storagemutated-1' event must be added on the initial evaluation of worker script.", source: https://static.whatsapp.net/rsrc.php/v4/yJ/r/mYzEJhJVwmn.js (113)
