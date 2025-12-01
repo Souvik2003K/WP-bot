@@ -1,0 +1,7 @@
+2025/12/01-09:36:13.509 46d4 Reusing MANIFEST C:\Users\maste\All_Files\TRIALS\wp\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/12/01-09:36:13.509 46d4 Recovering log #48
+2025/12/01-09:36:13.526 46d4 Reusing old log C:\Users\maste\All_Files\TRIALS\wp\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000048.log 
+2025/12/01-09:36:15.663 2c88 Manual compaction at level-0 from '\x00\x19\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x1a\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/12/01-09:38:10.226 5700 Level-0 table #53: started
+2025/12/01-09:38:10.265 5700 Level-0 table #53: 1365112 bytes OK
+2025/12/01-09:38:10.268 5700 Delete type=0 #48
